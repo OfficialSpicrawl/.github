@@ -2,7 +2,30 @@
 
 <a href="https://spicrawl.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/logo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/logo-light.svg"><img alt="Spicrawl" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/logo-dark.svg" width="320"></picture></a>
 
+**Web scraping API for AI agents.** URL in, clean Markdown, HTML or JSON out.
+
+[**Website**](https://spicrawl.com) · [**Docs**](https://docs.spicrawl.com) · [**Get an API key**](https://app.spicrawl.com/signup) · [**llms.txt**](https://docs.spicrawl.com/llms.txt)
+
 </div>
+
+## Start
+
+```sh
+export SPICRAWL_API_KEY=spicrawl_live_...
+npx @spicrawl/cli scrape https://example.com --format markdown
+```
+
+## Connect your agent
+
+| | |
+|---|---|
+| **Claude Code, Cursor, Codex, VS Code** | `npx @spicrawl/cli init` |
+| **Any MCP client** | `https://mcp.spicrawl.com/mcp` ([guide](https://docs.spicrawl.com/agents/mcp)) |
+| **Gemini CLI** | `gemini extensions install https://github.com/OfficialSpicrawl/agent-plugins` |
+| **OpenCode** | `"plugin": ["opencode-spicrawl"]` |
+| **Any Agent Skills tool** | `npx skills add OfficialSpicrawl/agent-plugins` ([docs](https://docs.spicrawl.com/agents/skill)) |
+
+## Repositories
 
 <table width="100%">
 <tr>
@@ -23,6 +46,15 @@
 </tr>
 </table>
 
+## Find Spicrawl
+
+| | |
+|---|---|
+| **Docs** | [Overview](https://docs.spicrawl.com) · [MCP](https://docs.spicrawl.com/agents/mcp) · [Agent skill](https://docs.spicrawl.com/agents/skill) · [CLI](https://docs.spicrawl.com/cli/overview) · [llms.txt](https://docs.spicrawl.com/llms.txt) |
+| **npm** | [@spicrawl/sdk](https://www.npmjs.com/package/@spicrawl/sdk) · [@spicrawl/cli](https://www.npmjs.com/package/@spicrawl/cli) · [@spicrawl/mcp](https://www.npmjs.com/package/@spicrawl/mcp) · [opencode-spicrawl](https://www.npmjs.com/package/opencode-spicrawl) |
+| **Directories** | [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.OfficialSpicrawl/mcp) · [Smithery](https://smithery.ai/servers/spicrawl/web-scraper) · [Glama](https://glama.ai/mcp/connectors/com.spicrawl.mcp) · [Cursor Directory](https://cursor.directory/plugins/spicrawl) · [Dify](https://marketplace.dify.ai/plugin/spicrawl/spicrawl) |
+| **Support** | [support@spicrawl.com](mailto:support@spicrawl.com) · Security: put "Security" in the subject, or use private vulnerability reporting on the affected repo |
+
 <div align="center">
-<sub><a href="https://spicrawl.com">Website</a> · <a href="https://docs.spicrawl.com">Docs</a> · <a href="https://app.spicrawl.com/signup">API key</a> · <a href="https://docs.spicrawl.com/llms.txt">llms.txt</a> · In beta · Security: support@spicrawl.com</sub>
+<sub>Spicrawl is in beta. Agent calls run under your API key with the same limits and credits as the API.</sub>
 </div>
