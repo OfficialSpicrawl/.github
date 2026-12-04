@@ -1,11 +1,13 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/337738096?v=4" alt="Spicrawl" width="72" />
+
 # Spicrawl
 
 **Unlock the web for any agent.**
-Send a URL, get clean Markdown, HTML or JSON.
+URL to clean Markdown, HTML, or JSON.
 
-[Website](https://spicrawl.com) · [Docs](https://docs.spicrawl.com) · [Get an API key](https://app.spicrawl.com/signup) · [llms.txt](https://docs.spicrawl.com/llms.txt)
+[Website](https://spicrawl.com) · [Docs](https://docs.spicrawl.com) · [API Key](https://app.spicrawl.com/signup) · [llms.txt](https://docs.spicrawl.com/llms.txt)
 
 ```sh
 npx @spicrawl/cli scrape https://example.com --format markdown
@@ -13,13 +15,13 @@ npx @spicrawl/cli scrape https://example.com --format markdown
 
 </div>
 
-## Build with Spicrawl
-
-| | |
+| Client | Purpose |
 |---|---|
-| [**MCP**](https://github.com/OfficialSpicrawl/mcp) | 25 tools for any MCP client · `https://mcp.spicrawl.com/mcp` |
-| [**Agent plugins**](https://github.com/OfficialSpicrawl/agent-plugins) | Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI and more |
+| [**MCP**](https://github.com/OfficialSpicrawl/mcp) | 25 tools at `https://mcp.spicrawl.com/mcp` |
+| [**Agent Plugins**](https://github.com/OfficialSpicrawl/agent-plugins) | Claude Code, Cursor, Codex, Copilot CLI & more |
 | [**SDK**](https://github.com/OfficialSpicrawl/sdk) | Typed TypeScript client |
-| [**CLI**](https://github.com/OfficialSpicrawl/cli) | Scriptable, with one-command agent setup: `npx @spicrawl/cli init` |
+| [**CLI**](https://github.com/OfficialSpicrawl/cli) | Terminal scraper & `npx @spicrawl/cli init` |
 
-<sub>In beta · Security issues: support@spicrawl.com</sub>
+<div align="center">
+<sub>Beta · Security: support@spicrawl.com</sub>
+</div>
