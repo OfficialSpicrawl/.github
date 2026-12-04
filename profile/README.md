@@ -1,33 +1,28 @@
 <div align="center">
 
-<a href="https://spicrawl.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/banner-light.svg">
-    <img alt="Spicrawl: unlock the web for any agent" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/banner-dark.svg" width="100%">
-  </picture>
-</a>
-
-<br>
-
-[![Website](https://img.shields.io/badge/Website-spicrawl.com-000000?style=for-the-badge)](https://spicrawl.com)
-[![Docs](https://img.shields.io/badge/Docs-read-000000?style=for-the-badge)](https://docs.spicrawl.com)
-[![API key](https://img.shields.io/badge/Get_API_key-free-000000?style=for-the-badge)](https://app.spicrawl.com/signup)
-[![llms.txt](https://img.shields.io/badge/llms.txt-agents-000000?style=for-the-badge)](https://docs.spicrawl.com/llms.txt)
+<a href="https://spicrawl.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/logo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/logo-light.svg"><img alt="Spicrawl" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/logo-dark.svg" width="320"></picture></a>
 
 </div>
 
-<br>
-
-<table>
-  <tr>
-    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/mcp"><b>MCP</b></a><br><sub>25 tools, hosted at<br><code>mcp.spicrawl.com/mcp</code></sub></td>
-    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/agent-plugins"><b>Agent plugins</b></a><br><sub>Claude Code, Cursor, Codex, Copilot CLI and more</sub></td>
-    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/sdk"><b>SDK</b></a><br><sub>Typed TypeScript client</sub></td>
-    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/cli"><b>CLI</b></a><br><sub>Scriptable, with<br><code>npx @spicrawl/cli init</code></sub></td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/OfficialSpicrawl/mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-mcp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-mcp-light.svg"><img alt="mcp" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-mcp-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/cli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-cli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-cli-light.svg"><img alt="cli" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-cli-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/langchain-spicrawl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-langchain-spicrawl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-langchain-spicrawl-light.svg"><img alt="langchain-spicrawl" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-langchain-spicrawl-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/docs2skill"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-docs2skill-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-docs2skill-light.svg"><img alt="docs2skill" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-docs2skill-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/change-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-change-monitor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-change-monitor-light.svg"><img alt="change-monitor" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-change-monitor-dark.svg" width="100%"></picture></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/OfficialSpicrawl/agent-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-agent-plugins-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-agent-plugins-light.svg"><img alt="agent-plugins" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-agent-plugins-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-sdk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-sdk-light.svg"><img alt="sdk" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-sdk-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/n8n-nodes-spicrawl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-n8n-nodes-spicrawl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-n8n-nodes-spicrawl-light.svg"><img alt="n8n-nodes-spicrawl" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-n8n-nodes-spicrawl-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/langchain-spicrawl-js"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-langchain-spicrawl-js-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-langchain-spicrawl-js-light.svg"><img alt="langchain-spicrawl-js" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-langchain-spicrawl-js-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/OfficialSpicrawl/price-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-price-tracker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-price-tracker-light.svg"><img alt="price-tracker" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/card-price-tracker-dark.svg" width="100%"></picture></a>
+</td>
+</tr>
 </table>
 
 <div align="center">
-<sub>In beta · Security: support@spicrawl.com</sub>
+<sub><a href="https://spicrawl.com">Website</a> · <a href="https://docs.spicrawl.com">Docs</a> · <a href="https://app.spicrawl.com/signup">API key</a> · <a href="https://docs.spicrawl.com/llms.txt">llms.txt</a> · In beta · Security: support@spicrawl.com</sub>
 </div>

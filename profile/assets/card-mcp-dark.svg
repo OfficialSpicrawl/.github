@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="254" viewBox="0 0 560 254" fill="none">
+<rect x="0.5" y="0.5" width="559" height="239" rx="16" fill="#0a0a0a" stroke="#27272a"/>
+<text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#71717a">CORE</text>
+<text x="532" y="42" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#71717a">↗</text>
+<text x="28" y="78" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#fafafa">mcp</text>
+<text x="28" y="116" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#a1a1aa">Hosted MCP server with 25 scraping tools for Claude,</text>
+<text x="28" y="140" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#a1a1aa">Cursor and any agent.</text>
+<rect x="28" y="160" width="504" height="34" rx="8" fill="#111113" stroke="#27272a"/>
+<text x="44" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#fafafa">https://mcp.spicrawl.com/mcp</text>
+<circle cx="34" cy="215" r="4" fill="#fafafa"/>
+<text x="46" y="220" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#71717a">JavaScript</text>
+</svg>

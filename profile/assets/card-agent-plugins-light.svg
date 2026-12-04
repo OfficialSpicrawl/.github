@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="202" viewBox="0 0 560 202" fill="none">
+<rect x="0.5" y="0.5" width="559" height="187" rx="16" fill="#ffffff" stroke="#e4e4e7"/>
+<text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#71717a">CORE</text>
+<text x="532" y="42" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#71717a">↗</text>
+<text x="28" y="78" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#09090b">agent-plugins</text>
+<text x="28" y="116" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#52525b">One-step plugins for Claude Code, Cursor, Codex,</text>
+<text x="28" y="140" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#52525b">Gemini CLI, Copilot CLI and more.</text>
+<circle cx="34" cy="161" r="4" fill="#09090b"/>
+<text x="46" y="166" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#71717a">Python</text>
+</svg>
