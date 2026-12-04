@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌶️ Spicrawl
+# Spicrawl
 
 **Unlock the web for any agent.**
 Send a URL, get clean Markdown, HTML or JSON.
