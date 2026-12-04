@@ -1,27 +1,33 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/337738096?v=4" alt="Spicrawl" width="72" />
+<a href="https://spicrawl.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/banner-light.svg">
+    <img alt="Spicrawl: unlock the web for any agent" src="https://raw.githubusercontent.com/OfficialSpicrawl/.github/main/profile/assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
-# Spicrawl
+<br>
 
-**Unlock the web for any agent.**
-URL to clean Markdown, HTML, or JSON.
-
-[Website](https://spicrawl.com) · [Docs](https://docs.spicrawl.com) · [API Key](https://app.spicrawl.com/signup) · [llms.txt](https://docs.spicrawl.com/llms.txt)
-
-```sh
-npx @spicrawl/cli scrape https://example.com --format markdown
-```
+[![Website](https://img.shields.io/badge/Website-spicrawl.com-000000?style=for-the-badge)](https://spicrawl.com)
+[![Docs](https://img.shields.io/badge/Docs-read-000000?style=for-the-badge)](https://docs.spicrawl.com)
+[![API key](https://img.shields.io/badge/Get_API_key-free-000000?style=for-the-badge)](https://app.spicrawl.com/signup)
+[![llms.txt](https://img.shields.io/badge/llms.txt-agents-000000?style=for-the-badge)](https://docs.spicrawl.com/llms.txt)
 
 </div>
 
-| Client | Purpose |
-|---|---|
-| [**MCP**](https://github.com/OfficialSpicrawl/mcp) | 25 tools at `https://mcp.spicrawl.com/mcp` |
-| [**Agent Plugins**](https://github.com/OfficialSpicrawl/agent-plugins) | Claude Code, Cursor, Codex, Copilot CLI & more |
-| [**SDK**](https://github.com/OfficialSpicrawl/sdk) | Typed TypeScript client |
-| [**CLI**](https://github.com/OfficialSpicrawl/cli) | Terminal scraper & `npx @spicrawl/cli init` |
+<br>
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/mcp"><b>MCP</b></a><br><sub>25 tools, hosted at<br><code>mcp.spicrawl.com/mcp</code></sub></td>
+    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/agent-plugins"><b>Agent plugins</b></a><br><sub>Claude Code, Cursor, Codex, Copilot CLI and more</sub></td>
+    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/sdk"><b>SDK</b></a><br><sub>Typed TypeScript client</sub></td>
+    <td width="25%" valign="top"><a href="https://github.com/OfficialSpicrawl/cli"><b>CLI</b></a><br><sub>Scriptable, with<br><code>npx @spicrawl/cli init</code></sub></td>
+  </tr>
+</table>
 
 <div align="center">
-<sub>Beta · Security: support@spicrawl.com</sub>
+<sub>In beta · Security: support@spicrawl.com</sub>
 </div>
